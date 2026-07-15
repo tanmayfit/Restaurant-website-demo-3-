@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swad Restaurant</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header" id="header">
+  <div class="nav-container">
+    <div class="logo">Swad<span>.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h4>Welcome to Swad Restaurant</h4>
+    <h1>Asli Swad, <br>Asli Zaika</h1>
+    <p>Taaza ingredients aur pyaar se banaya gaya khana, aapke dil tak pahunchne ke liye.</p>
+    <div class="hero-buttons">
+      <a href="#menu" class="btn btn-primary">Menu Dekhein</a>
+      <a href="#contact" class="btn btn-outline">Table Book Karein</a>
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section class="about" id="about">
+  <div class="about-container">
+    <div class="about-img">
+      <div class="img-box"></div>
+    </div>
+    <div class="about-text">
+      <h4>Hamare Baare Mein</h4>
+      <h2>Har Plate Mein Ek Kahani</h2>
+      <p>Swad Restaurant mein hum 20 saalon se apne customers ko authentic Indian aur North Indian flavours parosne mein juté hain. Hamare chefs ka har dish traditional recipes aur modern touch ka perfect combination hai.</p>
+      <div class="about-stats">
+        <div class="stat">
+          <h3>20+</h3>
+          <p>Saalon ka Anubhav</p>
+        </div>
+        <div class="stat">
+          <h3>50+</h3>
+          <p>Special Dishes</p>
+        </div>
+        <div class="stat">
+          <h3>10k+</h3>
+          <p>Khush Customers</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Menu Section -->
+<section class="menu" id="menu">
+  <div class="section-title">
+    <h4>Hamara Menu</h4>
+    <h2>Special Dishes</h2>
+  </div>
+
+  <div class="menu-filters" id="menuFilters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="starter">Starters</button>
+    <button class="filter-btn" data-filter="main">Main Course</button>
+    <button class="filter-btn" data-filter="dessert">Dessert</button>
+    <button class="filter-btn" data-filter="drinks">Drinks</button>
+  </div>
+
+  <div class="menu-grid" id="menuGrid">
+    <!-- Cards JS se aayenge -->
+  </div>
+</section>
+
+<!-- Gallery Section -->
+<section class="gallery" id="gallery">
+  <div class="section-title">
+    <h4>Gallery</h4>
+    <h2>Ek Jhalak Hamari Duniya Ki</h2>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item"></div>
+    <div class="gallery-item"></div>
+    <div class="gallery-item"></div>
+    <div class="gallery-item"></div>
+    <div class="gallery-item"></div>
+    <div class="gallery-item"></div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials">
+  <div class="section-title light">
+    <h4>Testimonials</h4>
+    <h2>Customers Kya Kehte Hain</h2>
+  </div>
+  <div class="testimonial-slider" id="testimonialSlider">
+    <div class="testimonial-card active">
+      <p>"Yahan ka khana bilkul ghar jaisa lagta hai. Service bhi zabardast hai. Highly recommended!"</p>
+      <h4>- Rohit Sharma</h4>
+    </div>
+    <div class="testimonial-card">
+      <p>"Best restaurant in the city! Butter chicken toh must try hai. Ambience bhi bahut acha hai."</p>
+      <h4>- Priya Verma</h4>
+    </div>
+    <div class="testimonial-card">
+      <p>"Family ke saath ek perfect evening spend karne ke liye best jagah. Staff bahut friendly hai."</p>
+      <h4>- Amit Singh</h4>
+    </div>
+  </div>
+  <div class="slider-dots" id="sliderDots"></div>
+</section>
+
+<!-- Contact / Reservation -->
+<section class="contact" id="contact">
+  <div class="section-title">
+    <h4>Contact Us</h4>
+    <h2>Table Book Karein</h2>
+  </div>
+  <div class="contact-container">
+    <form id="reservationForm" class="reservation-form">
+      <div class="form-row">
+        <input type="text" id="name" placeholder="Aapka Naam" required>
+        <input type="tel" id="phone" placeholder="Phone Number" required>
+      </div>
+      <div class="form-row">
+        <input type="date" id="date" required>
+        <input type="time" id="time" required>
+      </div>
+      <input type="number" id="guests" placeholder="Kitne Log?" min="1" max="20" required>
+      <textarea id="message" placeholder="Special Request (optional)" rows="4"></textarea>
+      <button type="submit" class="btn btn-primary full-width">Book Now</button>
+      <p id="formMsg"></p>
+    </form>
+
+    <div class="contact-info">
+      <div class="info-card">
+        <h3>📍 Address</h3>
+        <p>123, MG Road, Connaught Place, New Delhi</p>
+      </div>
+      <div class="info-card">
+        <h3>📞 Phone</h3>
+        <p>+91 98765 43210</p>
+      </div>
+      <div class="info-card">
+        <h3>🕒 Timing</h3>
+        <p>Mon - Sun: 11:00 AM - 11:00 PM</p>
+      </div>
+      <div class="info-card">
+        <h3>✉️ Email</h3>
+        <p>info@swadrestaurant.com</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-logo">Swad<span>.</span></div>
+    <p>© 2026 Swad Restaurant. Sabhi Rights Reserved.</p>
+    <div class="social-icons">
+      <a href="#">FB</a>
+      <a href="#">IG</a>
+      <a href="#">TW</a>
+    </div>
+  </div>
+</footer>
+
+<button id="scrollTopBtn" title="Top par jayein">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
